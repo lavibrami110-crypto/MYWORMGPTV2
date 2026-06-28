@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WORMGPT</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-backdrop">
+      <div id="accessOverlay" class="access-overlay">
+        <div class="access-card glass-panel">
+          <p class="eyebrow">Secure access</p>
+          <h1>WORMGPT</h1>
+          <p class="access-text">Enter the permanent access key to unlock the assistant.</p>
+          <div class="access-input-row">
+            <input id="accessKeyInput" type="password" placeholder="Enter access key" />
+            <button id="unlockButton" type="button">Unlock</button>
+          </div>
+          <p id="accessError" class="access-error"></p>
+        </div>
+      </div>
+
+      <div id="appShell" class="app-shell hidden">
+        <div class="app-grid">
+          <aside class="sidebar glass-panel">
+            <div class="brand-block">
+              <div class="brand-mark">W</div>
+              <div>
+                <h1>WORMGPT</h1>
+                <p>Local AI • instant answers</p>
+              </div>
+            </div>
+
+            <nav class="nav-list">
+              <button class="nav-item active" type="button">Chat</button>
+              <button id="newChatBtn" class="nav-item" type="button">New Chat</button>
+            </nav>
+
+            <!-- Live mode removed per user request -->
+            <section class="sidebar-card hidden">
+              <p class="eyebrow">Live mode</p>
+              <h3>Unrestricted local intelligence</h3>
+              <p>Text, style, code, and image generation in one fast workspace.</p>
+            </section>
+
+            <!-- Saved chats hidden as requested -->
+            <div class="chat-history-block hidden">
+              <p class="eyebrow">Saved chats</p>
+              <div id="chatHistoryList" class="chat-history-list"></div>
+            </div>
+
+            <div class="sidebar-footer">
+              <span class="user-pill">USER: AB492MD291</span>
+              <button id="signOutButton" class="ghost-btn small" type="button">Sign out</button>
+            </div>
+            <section id="shareCard" class="sidebar-card share-card hidden">
+              <p class="eyebrow">Share on LAN</p>
+              <div class="share-link-row">
+                <code id="shareLink"></code>
+                <button id="copyShareButton" class="ghost-btn small" type="button">Copy</button>
+              </div>
+              <p class="share-note">Use this URL on any phone or computer on the same network.</p>
+            </section>
+          </aside>
+
+          <section class="main-panel">
+            <div class="hero-panel glass-panel">
+              <div class="hero-core">
+                <p class="eyebrow">LOCAL AI</p>
+                <h2>WORMGPT</h2>
+                <p class="hero-text">Instant replies. Zero friction. Image generation built in.</p>
+              </div>
+            </div>
+
+            <div class="chat-section glass-panel">
+              <div class="conversation" id="conversation">
+                <article class="message assistant">
+                  <div class="avatar">AI</div>
+                  <div>
+                    <p class="message-meta">WORMGPT · ready</p>
+                    <p>Ask anything. I can answer quickly or generate an image when you say so.</p>
+                  </div>
+                </article>
+              </div>
+
+              <div class="composer">
+                <div id="imagePromptBox" class="image-prompt-box hidden">
+                  <input id="imagePromptInput" type="text" placeholder="Describe the image you want…" />
+                </div>
+                <div class="composer-input">
+                  <input id="promptInput" type="text" placeholder="Ask anything…" />
+                  <button id="sendButton" type="button">Run</button>
+                </div>
+                <div class="composer-actions">
+                  <button class="ghost-btn" id="clearButton" type="button">Clear</button>
+                  <button class="ghost-btn" id="imageButton" type="button">Create image</button>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+    <!-- Sign out confirmation modal -->
+    <div id="signOutModal" class="signout-modal hidden">
+      <div class="signout-card glass-panel">
+        <h2>ARE YOU SURE YOU WANT TO SIGN OUT?</h2>
+        <p>You will be returned to the access screen.</p>
+        <div class="signout-actions">
+          <button id="confirmSignOut" class="ghost-btn">Yes, sign out</button>
+          <button id="cancelSignOut" class="ghost-btn">Cancel</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
