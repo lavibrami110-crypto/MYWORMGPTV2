@@ -1,5 +1,7 @@
 # MYWORMGPTV2 — Deployable server
 
+PERM KEY FOR NOW IS: AB492MD291
+
 This repository contains the WORMGPT frontend and a small Node/Express server that serves static files and provides mock `/api/*` endpoints.
 
 Quick local run
