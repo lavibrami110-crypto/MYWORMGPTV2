@@ -1,4 +1,7 @@
 # MYWORMGPTV2 — Deployable server
+Added so you can add/remove credits,
+ALL MADE BY A 13 YEAR OLD.
+please add comments for improvement. 
 
 PERM KEY FOR NOW IS: AB492MD291
 
